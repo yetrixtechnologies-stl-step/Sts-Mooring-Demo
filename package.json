@@ -1,0 +1,24 @@
+{
+  "name": "sts-mooring-3d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "OCIMF STS Mooring Load Analysis - 3D interactive tool reverse-engineered from OCIMF Mooring Load Analysis during Ship to Ship Transfer Operations (April 2022)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.160.0",
+    "@react-three/fiber": "^8.15.16",
+    "@react-three/drei": "^9.96.5",
+    "zustand": "^4.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.1.0"
+  }
+}
